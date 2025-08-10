@@ -1,0 +1,38 @@
+
+@font-face {
+  font-family: "DOS"; 
+  src: url('fonts/Px437_DOS-V_re_ANK24.woff2') format('woff2');
+   font-weight: normal;
+    font-style: normal;
+}
+
+:root { 
+	font-size: 1.125em;
+	color-scheme: light dark;
+	accent-color: teal;
+}
+
+body {
+	color: black;
+	font-family: "DOS", "Courier New", Courier, monospace;
+	font-smooth: never;
+	-webkit-font-smoothing: none;
+	-moz-font-smoothing: greyscale;
+}
+
+* { 
+	image-rendering: pixelated;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	scrollbar-color: cadetblue gainsboro;
+	overscroll-behavior: none;
+}
+
+
+
+.border {
+	border: 3px outset white;
+	background-color: rgb(255, 255, 255, 87%);
+	padding: 18px 36px; }
+	
